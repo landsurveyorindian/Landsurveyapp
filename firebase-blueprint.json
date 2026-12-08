@@ -24,7 +24,7 @@
     },
     "MarketListing": {
       "title": "MarketListing",
-      "description": "Land parcel listing on the Sthal Measure marketplace.",
+      "description": "Land parcel listing on the Bhu Survey Adda marketplace.",
       "type": "object",
       "properties": {
         "userId": { "type": "string" },

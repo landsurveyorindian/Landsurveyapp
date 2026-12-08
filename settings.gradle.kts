@@ -19,5 +19,5 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "SthalMeasure"
+rootProject.name = "Bhu Survey Adda"
 include(":app")

@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">Sthal Measure</string>
+    <string name="app_name">Bhu Survey Adda</string>
     <string name="tagline">All-India Land Surveying &amp; Cadastral GIS</string>
     <string name="sign_in_google">Sign In with Google</string>
     <string name="register_google">Register with Google</string>

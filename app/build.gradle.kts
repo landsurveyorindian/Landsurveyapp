@@ -7,14 +7,14 @@ plugins {
 }
 
 android {
-    namespace = "com.sthalmeasure.app"
+    namespace = "com.bhusurveyadda.app"
     compileSdk = 36
 
     defaultConfig {
-        applicationId = "com.sthalmeasure.app"
+        applicationId = "com.bhusurveyadda.app"
         minSdk = 26
         targetSdk = 36
-        versionCode = 7
+        versionCode = 105
         versionName = "1.0.0"
 
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
@@ -66,6 +66,10 @@ android {
 
 tasks.withType<Test> {
     timeout.set(Duration.ofMinutes(5))
+    systemProperty(
+        "robolectric.dependency.repo.url",
+        "https://maven-central.storage-download.googleapis.com/maven2"
+    )
     testLogging {
         events("passed", "failed", "skipped")
     }

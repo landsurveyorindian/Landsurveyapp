@@ -1,4 +1,4 @@
-# Sthal Measure (Android)
+# Bhu Survey Adda (Android)
 
 Native **Kotlin + Jetpack Compose** GIS and land surveying application for Indian landowners, licensed surveyors, civil engineers, and revenue officials.
 
